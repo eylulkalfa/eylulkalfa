@@ -12,7 +12,7 @@
 ### 👩‍💻 About Me
 
 *   🎓 I'm currently a 2nd-year Software Engineering student at Karadeniz Technical University.
-*   🔭 I'm actively working on a TÜBİTAK 2209-A research project focused on pharmaceutical data and developing solutions as a team member for the Teknofest 2024-2025 Aviation AI competition.
+*   🔭 I'm actively working on a TÜBİTAK 2209-A research project focused on pharmaceutical data and developing solutions as a team member for the Teknofest 2025-2026 Aviation AI competition.
 *   🤝 I previously served as a board member and Event Department Head for the KTU Artificial Intelligence Club.
 *   💻 I specialize in **Python**, **Java**, and **Machine Learning** algorithms (YOLO, CNN).
 *   🚀 **Google AI & Tech Academy Fellow** & Paribu University Code Prix 2nd Place Winner.
